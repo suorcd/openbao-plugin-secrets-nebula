@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.10.4] - 2026-12-19
+
+### Changed
+- Upgraded `golang.org/x/crypto` v0.59.0 → v0.62.0, with indirect updates to `golang.org/x/net` v0.65.0, `golang.org/x/sys` v0.51.0, `golang.org/x/text` v0.45.0, `google.golang.org/grpc` v1.86.0, and the `google.golang.org/genproto/googleapis/rpc` snapshot to 2026-12-14
+- Updated flake inputs to nixpkgs 2026-12-16, which ships Go 1.27.4 (matching `.goversion`); regenerated `vendorHash`
+- OpenBao `api/v2` and `sdk/v2` stay at v2.7.1 because upstream still has not published Go module tags for server v2.7.4; validated the rebuilt plugin against an OpenBao v2.7.4 server
+- `slackhq/nebula` stays at v1.12.0, which is still the latest release
+- `github.com/armon/go-metrics` stays at v0.4.1 and `github.com/hashicorp/go-metrics` at v0.6.1 due to the upstream module-path/compat constraints
+
 ## [v2.10.3] - 2026-11-28
 
 ### Changed
@@ -151,7 +160,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added validation to prevent unintended CA overwrites
 - Added safety checks for CA rotation operations
 
-[Unreleased]: https://github.com/suorcd/openbao-plugin-secrets-nebula/compare/v2.10.3...HEAD
+[Unreleased]: https://github.com/suorcd/openbao-plugin-secrets-nebula/compare/v2.10.4...HEAD
+[v2.10.4]: https://github.com/suorcd/openbao-plugin-secrets-nebula/compare/v2.10.3...v2.10.4
 [v2.10.3]: https://github.com/suorcd/openbao-plugin-secrets-nebula/compare/v2.10.2...v2.10.3
 [v2.10.2]: https://github.com/suorcd/openbao-plugin-secrets-nebula/compare/v2.10.1...v2.10.2
 [v2.10.1]: https://github.com/suorcd/openbao-plugin-secrets-nebula/compare/v2.10.0...v2.10.1

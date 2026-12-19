@@ -23,7 +23,7 @@
 
           openbao-plugin-secrets-nebula =
             let
-              version = "2.10.3";
+              version = "2.10.4";
             in
             pkgs.buildGo127Module {
               pname = "openbao-plugin-secrets-nebula";
@@ -45,7 +45,7 @@
               # Nix requires the vendor hash to guarantee reproducibility.
               # Leave this as fakeHash for the first build. It will fail and
               # give you the real hash, which you will paste here.
-              vendorHash = "sha256-+GN7pXrDzbWucSXZfUf87NGEMbXbO7lRE3ubrdGl7RA=";
+              vendorHash = "sha256-qjLQXCWv2EZH6OpAhrrqXDhs+qvP8FhT3ZdtYUDwt7s=";
 
               meta = with pkgs.lib; {
                 description = "OpenBao Secrets Engine for Nebula PKI";
