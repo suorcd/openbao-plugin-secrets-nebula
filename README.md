@@ -51,7 +51,7 @@ in [LICENSE](LICENSE).
 
    ```shell
    # Download and extract the plugin
-   wget [https://github.com/suorcd/openbao-plugin-secrets-nebula/releases/latest/download/openbao-plugin-secrets-nebula_Linux_x86_64.tar.gz](https://github.com/suorcd/openbao-plugin-secrets-nebula/releases/latest/download/openbao-plugin-secrets-nebula_Linux_x86_64.tar.gz)
+   wget https://github.com/suorcd/openbao-plugin-secrets-nebula/releases/latest/download/openbao-plugin-secrets-nebula_Linux_x86_64.tar.gz
    tar -xzf openbao-plugin-secrets-nebula_Linux_x86_64.tar.gz
 
    # Move the plugin to OpenBao's plugin directory
