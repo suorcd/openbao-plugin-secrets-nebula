@@ -3,10 +3,29 @@
 A secrets engine plugin for [OpenBao](https://github.com/openbao/openbao) (and HashiCorp Vault) that manages [Slack Nebula](https://github.com/slackhq/nebula) certificates.
 
 > [!IMPORTANT]  
-> **V2 Certificate Support:** This fork upgrades the underlying `slackhq/nebula` engine to `v1.10.3+` to fully support issuing, managing, and parsing modern **Nebula V2 Certificates**.
+> **V2 Certificate Support:** This plugin upgrades the underlying `slackhq/nebula` engine to `v1.10.3+` to fully support issuing, managing, and parsing modern **Nebula V2 Certificates**.
 
 > [!NOTE]  
 > **Vault Compatibility:** This plugin was developed and tested against OpenBao, but basic testing with HashiCorp Vault looks promising. If you test this with Vault, please open an issue if you run into any compatibility problems.
+
+## Project lineage
+
+This is the maintained continuation of a line of Nebula secrets plugins:
+
+- [Oogy](https://github.com/Oogy) wrote the original
+  [vault-plugin-secrets-nebula](https://github.com/Oogy/vault-plugin-secrets-nebula)
+  for HashiCorp Vault.
+- [Matthias Krauser](https://github.com/mkrauser) ported it to OpenBao as
+  [openbao-plugin-secrets-nebula](https://github.com/mkrauser/openbao-plugin-secrets-nebula).
+- This repository carries that work forward with Nebula V2 certificate
+  support, current dependencies, and signed-off releases. It began as a
+  fork of Matthias's port; the original fork, with its issue and pull
+  request history, is preserved at
+  [openbao-plugin-secrets-nebula-fork-archive](https://github.com/suorcd/openbao-plugin-secrets-nebula-fork-archive).
+
+Thank you to Oogy and Matthias for the foundation this builds on. The
+code remains MIT licensed, with all original copyright notices preserved
+in [LICENSE](LICENSE).
 
 ## Features
 
