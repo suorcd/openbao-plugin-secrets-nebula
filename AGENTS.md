@@ -38,7 +38,7 @@ Version literals live in several places; bump them all before tagging:
 4. `README.md` download URLs and `-version=`/`plugin-version=` examples
 5. `.goversion` patch level (release workflow reads it via `go-version-file`)
 
-Then: merge to `feature/main-v2-dev` (squash, keep the `Assisted-by:` trailer), tag `vX.Y.Z` (lightweight, matches existing tags), push the tag, verify the goreleaser release (assets, checksums, Full Changelog link, binary logs its version).
+Then: merge to `main` (squash, keep the `Assisted-by:` trailer), tag `vX.Y.Z` (lightweight, matches existing tags), push the tag, verify the goreleaser release (assets, checksums, Full Changelog link, binary logs its version).
 
 ## Architecture
 

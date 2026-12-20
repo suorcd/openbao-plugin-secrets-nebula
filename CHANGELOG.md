@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Repository is now standalone rather than a fork, with `main` as the default branch; the original fork is archived at suorcd/openbao-plugin-secrets-nebula-fork-archive. Clone and release URLs are unchanged.
+- Actions pinned by commit SHA and GoReleaser pinned to v2.20.6; Dependabot enabled for Go modules and GitHub Actions; branch protection on `main`.
+
 ## [v2.10.4] - 2026-12-19
 
 ### Changed
