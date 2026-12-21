@@ -1,0 +1,52 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "America/Los_Angeles",
+  "schedule": [
+    "before 6am on monday"
+  ],
+  "labels": [
+    "dependencies"
+  ],
+  "nix": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "Group Go minor and patch updates",
+      "matchManagers": [
+        "gomod"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "go minor and patch updates"
+    },
+    {
+      "description": "Group GitHub Actions updates and pin to digests",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "groupName": "github actions updates",
+      "pinDigests": true
+    },
+    {
+      "description": "Fix Nix vendorHash after Go updates (self-hosted Renovate only)",
+      "matchManagers": [
+        "gomod"
+      ],
+      "postUpgradeTasks": {
+        "commands": [
+          "bash scripts/fix-vendor-hash.sh"
+        ],
+        "fileFilters": [
+          "flake.nix"
+        ],
+        "executionMode": "branch"
+      }
+    }
+  ]
+}
